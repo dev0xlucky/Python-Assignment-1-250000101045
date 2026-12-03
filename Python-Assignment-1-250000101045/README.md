@@ -7,7 +7,8 @@
 **Section:** A  
 **Branch:** B.Tech CSE
 
-This folder contains 50 beginner-level Python programs. Each question is saved separately as `Q01.py` through `Q50.py`.
+This folder contains 50 beginner-level Python programs. 
+Each question is saved separately as `Q01.py` through `Q50.py`.
 
 Run a program using:
 
