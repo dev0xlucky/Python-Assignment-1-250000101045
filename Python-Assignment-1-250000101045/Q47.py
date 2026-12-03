@@ -1,0 +1,6 @@
+numbers = list((1, 2, 3))
+values = tuple([4, 5, 6])
+student = dict(name="Lakshya", roll=101)
+print(numbers)
+print(values)
+print(student)
